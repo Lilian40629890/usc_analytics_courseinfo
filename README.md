@@ -15,7 +15,7 @@ Course notes, exam cheat sheets, and selected review questions from my MS in Ana
 | [ISE 529](ise529_tao-ma_2025fall/) | Predictive Analytics | Tao Ma | Fall 2025 |
 | [ISE 530](ise530_andres-gomez_2026spring/) | Optimization Methods for Analytics | Andres Gomez | Spring 2026 |
 | [ISE 543](ise543_bruce-wilcox_2026spring/) | Enterprise Business Intelligence and Systems Analytics | Bruce Wilcox | Spring 2026 |
-| [ISE 541](ise541_tao-ma_2026fall/) | Time Series and Spatial Data Analysis | Tao Ma | Fall 2026 (in progress) |
+| [ISE 541](ise541_tao-ma_2026fall/) | Time Series and Spatial Data Analysis | Tao Ma | Fall 2026 |
 | [ISE 558](ise558_bruce-wilcox_2026fall/) | Fundamentals of Data Engineering | Bruce Wilcox | Fall 2026 (in progress) |
 
 ## Structure
@@ -122,7 +122,24 @@ Practice questions distributed before each exam, with my own worked answers.
 
 **Instructor:** Tao Ma · **Term:** Fall 2026
 
-Course in progress. Materials will be added during the semester.
+#### Topics covered
+
+- Time series fundamentals: autocovariance, stationarity, decomposition, and exponential smoothing (Holt-Winters)
+- Box-Jenkins modeling: AR, MA, ARMA, ARIMA, and seasonal ARIMA (SARIMA), with residual diagnostics
+- Multivariate time series: vector white noise and VAR/VARMA models
+- Financial time series: ARCH/GARCH volatility models and Markov switching models
+- Spatial statistics: spatial point patterns and intensity
+
+#### Exam Practice Questions
+
+Practice questions distributed in class before each exam, with my own worked answers.
+
+- [Midterm 1 practice questions](ise541_tao-ma_2026fall/midterm-1-practice-question.pdf)
+- [Midterm 2 practice questions](ise541_tao-ma_2026fall/midterm-2-practice-question.pdf)
+
+#### Personal Course Notes
+
+- [Course notes](ise541_tao-ma_2026fall/course-notes.pdf)
 
 ### ISE 558 — Fundamentals of Data Engineering
 
