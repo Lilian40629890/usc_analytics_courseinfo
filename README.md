@@ -16,7 +16,7 @@ Course notes, exam cheat sheets, and selected review questions from my MS in Ana
 | [ISE 530](ise530_andres-gomez_2026spring/) | Optimization Methods for Analytics | Andres Gomez | Spring 2026 |
 | [ISE 543](ise543_bruce-wilcox_2026spring/) | Enterprise Business Intelligence and Systems Analytics | Bruce Wilcox | Spring 2026 |
 | [ISE 541](ise541_tao-ma_2026fall/) | Time Series and Spatial Data Analysis | Tao Ma | Fall 2026 |
-| [ISE 558](ise558_bruce-wilcox_2026fall/) | Fundamentals of Data Engineering | Bruce Wilcox | Fall 2026 (in progress) |
+| [ISE 558](ise558_bruce-wilcox_2026fall/) | Fundamentals of Data Engineering | Bruce Wilcox | Fall 2026 |
 
 ## Structure
 
@@ -145,7 +145,14 @@ Practice questions distributed in class before each exam, with my own worked ans
 
 **Instructor:** Bruce Wilcox · **Term:** Fall 2026
 
-Course in progress. Materials will be added during the semester.
+#### Exam Materials
+
+- [Exam 1 instructions](ise558_bruce-wilcox_2026fall/exam-1-instrutions.pdf)
+- [Exam 1 review questions](ise558_bruce-wilcox_2026fall/exam-1-review-questions.pdf)
+- [Exam 1 review questions solutions](ise558_bruce-wilcox_2026fall/exam-1-review-questions.pdf-solutions.pdf)
+- [Exam 2 instructions](ise558_bruce-wilcox_2026fall/exam-2-instrutions.pdf)
+- [Exam 2 review questions](ise558_bruce-wilcox_2026fall/exam-2-review-questions.pdf)
+- [Exam 2 review questions solution](ise558_bruce-wilcox_2026fall/exam-2-review-questions-solution.pdf)
 
 ## Note
 
